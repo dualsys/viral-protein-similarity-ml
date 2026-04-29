@@ -1,0 +1,61 @@
+Per-Family Accuracy
+-------------------
+Adenovirus: 0.3900
+Dengue virus: 0.9925
+Ebola virus: 1.0000
+Enterovirus A: 1.0000
+Enterovirus B: 0.9975
+Enterovirus C: 0.8050
+Enterovirus D: 1.0000
+Hantavirus: 0.9950
+Hepatitis A virus: 1.0000
+Hepatitis C virus: 1.0000
+Human T-lymphotropic virus 2: 1.0000
+Human alphaherpesvirus 1: 0.9750
+Human alphaherpesvirus 2: 0.9675
+Human alphaherpesvirus 3: 1.0000
+Human astrovirus: 0.9950
+Human betaherpesvirus 5: 0.9800
+Human betaherpesvirus 6A: 0.9825
+Human betaherpesvirus 6B: 0.9725
+Human betaherpesvirus 7: 0.9928
+Human bocavirus: 1.0000
+Human coronavirus 229E: 0.9925
+Human coronavirus HKU1: 0.9949
+Human coronavirus NL63: 0.9975
+Human coronavirus OC43: 0.9975
+Human gammaherpesvirus 4: 1.0000
+Human gammaherpesvirus 8: 1.0000
+Human immunodeficiency virus 1: 0.9975
+Human immunodeficiency virus 2: 1.0000
+Human mastadenovirus A: 0.9900
+Human mastadenovirus B: 0.9825
+Human mastadenovirus C: 0.9850
+Human mastadenovirus D: 1.0000
+Human mastadenovirus E: 0.9950
+Human mastadenovirus F: 0.9925
+Human metapneumovirus: 1.0000
+Human papillomavirus: 1.0000
+Human parainfluenza virus: 1.0000
+Human parvovirus B19: 1.0000
+Human polyomavirus 6: 0.9714
+Human rhinovirus: 0.9975
+Influenza A virus: 1.0000
+Influenza B virus: 1.0000
+Influenza C virus: 1.0000
+Measles virus: 0.9900
+Monkeypox virus: 0.6000
+Mumps virus: 0.9925
+Norovirus: 0.9975
+Poliovirus: 0.9325
+Rotavirus: 0.9650
+Rubella virus: 0.9975
+Sapovirus: 0.9950
+Severe acute respiratory syndrome coronavirus: 0.9355
+Severe acute respiratory syndrome coronavirus 2: 1.0000
+Vaccinia virus: 0.9231
+Variola virus: 0.9875
+West Nile virus: 0.9975
+Yellow fever virus: 0.9775
+Zika virus: 0.9850
+orthopneumovirus: 1.0000

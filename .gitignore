@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.npy
+*.pkl
+*.json
+*.DS_Store

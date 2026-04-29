@@ -1,0 +1,26 @@
+ python prepare_features_onehot.py
+
+Loaded 105252 protein sequences
+Number of families: 62
+
+One-hot feature extraction complete
+X shape: (105252, 10000)
+y shape: (105252,)
+Max sequence length: 500
+Features saved to: features
+
+notes: 
+
+Why MAX_LEN = 500 is a good choice
+
+Covers most viral proteins
+
+Keeps feature size ≈ k-mer space (≈10k)
+
+Fair for Random Forest comparison
+
+Avoids GPU / deep learning dependency
+
+Thesis-ready sentence (optional)
+
+Protein sequences were encoded using fixed-length one-hot representations with truncation and zero-padding to a maximum length of 500 amino acids, yielding a 10,000-dimensional feature vector.

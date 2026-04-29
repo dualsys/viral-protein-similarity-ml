@@ -1,0 +1,78 @@
+=== KNN OneHot Results ===
+
+Cross-validation (Balanced Accuracy):
+[0.93839644 0.93979525 0.94010302]
+Mean: 0.9394315689791807
+
+Train time (s): 0.22
+Prediction time (s): 102.74
+
+Test Accuracy: 0.9403297068744358
+Test Balanced Accuracy: 0.9420515083800329
+
+Classification Report:
+                                                 precision    recall  f1-score   support
+
+                                     Adenovirus       0.46      0.41      0.43       400
+                                   Dengue virus       0.97      0.94      0.96       400
+                                    Ebola virus       1.00      1.00      1.00        26
+                                  Enterovirus A       0.96      0.95      0.95       400
+                                  Enterovirus B       0.94      0.95      0.94       400
+                                  Enterovirus C       0.86      0.80      0.83       400
+                                  Enterovirus D       0.96      0.96      0.96       400
+                                     Hantavirus       0.98      0.95      0.97       400
+                              Hepatitis A virus       0.99      0.97      0.98        76
+                              Hepatitis C virus       0.98      1.00      0.99       400
+                   Human T-lymphotropic virus 2       0.93      0.96      0.94        53
+                       Human alphaherpesvirus 1       0.95      0.94      0.95       400
+                       Human alphaherpesvirus 2       0.95      0.95      0.95       400
+                       Human alphaherpesvirus 3       0.98      0.98      0.98       400
+                               Human astrovirus       0.96      0.97      0.97       400
+                        Human betaherpesvirus 5       0.93      0.97      0.95       400
+                       Human betaherpesvirus 6A       0.97      0.98      0.97       400
+                       Human betaherpesvirus 6B       0.95      0.96      0.96       400
+                        Human betaherpesvirus 7       0.94      0.96      0.95       138
+                                Human bocavirus       0.98      0.96      0.97       400
+                         Human coronavirus 229E       0.99      0.99      0.99       400
+                         Human coronavirus HKU1       0.99      0.99      0.99       394
+                         Human coronavirus NL63       0.98      0.97      0.98       400
+                         Human coronavirus OC43       0.99      0.96      0.98       400
+                       Human gammaherpesvirus 4       0.96      0.98      0.97       400
+                       Human gammaherpesvirus 8       0.97      0.98      0.97       400
+                 Human immunodeficiency virus 1       0.93      0.90      0.91       400
+                 Human immunodeficiency virus 2       0.95      0.95      0.95       399
+                         Human mastadenovirus A       0.98      0.98      0.98       400
+                         Human mastadenovirus B       0.94      0.96      0.95       400
+                         Human mastadenovirus C       0.93      0.95      0.94       400
+                         Human mastadenovirus D       0.95      0.95      0.95       400
+                         Human mastadenovirus E       0.97      0.99      0.98       400
+                         Human mastadenovirus F       0.93      0.97      0.95       400
+                          Human metapneumovirus       0.97      0.97      0.97       400
+                           Human papillomavirus       0.96      0.93      0.94       400
+                      Human parainfluenza virus       0.99      0.98      0.98       166
+                           Human parvovirus B19       0.97      0.97      0.97       400
+                           Human polyomavirus 6       0.97      0.94      0.96        35
+                               Human rhinovirus       0.98      0.99      0.99       400
+                              Influenza A virus       0.99      0.97      0.98       400
+                              Influenza B virus       0.98      0.97      0.98       400
+                              Influenza C virus       0.98      0.97      0.97       375
+                                  Measles virus       0.98      0.98      0.98       400
+                                Monkeypox virus       0.51      0.55      0.53       400
+                                    Mumps virus       0.99      1.00      1.00       400
+                                      Norovirus       0.93      0.91      0.92       400
+                                     Poliovirus       0.82      0.89      0.85       400
+                                      Rotavirus       0.98      0.89      0.93       400
+                                  Rubella virus       0.99      0.98      0.98       400
+                                      Sapovirus       0.90      0.97      0.93       400
+  Severe acute respiratory syndrome coronavirus       0.93      0.90      0.92        31
+Severe acute respiratory syndrome coronavirus 2       0.99      0.99      0.99       400
+                                 Vaccinia virus       0.87      0.92      0.89       156
+                                  Variola virus       0.95      0.98      0.97       400
+                                West Nile virus       0.97      0.94      0.96       400
+                             Yellow fever virus       0.96      0.94      0.95       400
+                                     Zika virus       0.95      0.92      0.93       400
+                               orthopneumovirus       0.97      0.98      0.98       400
+
+                                       accuracy                           0.94     21049
+                                      macro avg       0.94      0.94      0.94     21049
+                                   weighted avg       0.94      0.94      0.94     21049
