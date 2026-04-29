@@ -1,147 +1,163 @@
-# DNA Sequence Classification using K-mer and One-Hot Encoding
+# 🧬 Alignment-Free Viral Protein Sequence Similarity Using Machine Learning
 
-This repository contains implementations of machine learning pipelines for DNA sequence classification using two different encoding strategies:
-
-* **K-mer encoding**
-* **One-hot encoding**
-
-We compare multiple models including Decision Trees, KNN, and Random Forest across both feature representations.
+This repository provides a machine learning-based, alignment-free framework for viral protein sequence similarity analysis using **k-mer** and **one-hot encoding** techniques.
 
 ---
 
-## 📁 Project Structure
+## 📌 Overview
 
-```
+The rapid growth of viral sequence data requires efficient methods for similarity analysis. Traditional alignment-based methods such as BLAST are computationally expensive. This project proposes an **alignment-free approach** that transforms protein sequences into numerical representations and applies machine learning models for classification and similarity detection.
+
+---
+
+## 🚀 Features
+
+* k-mer (k=3) based feature extraction
+* One-hot encoding of protein sequences
+* Machine learning models:
+
+  * Random Forest (RF)
+  * k-Nearest Neighbors (k-NN)
+  * Decision Tree (DT)
+* Centroid-based similarity analysis
+* Comparative analysis between k-mer and one-hot representations
+
+---
+
+## 📂 Project Structure
+
+```text id="struct01"
 .
-├── k-mer-encoding
-│   ├── dataprocessing.py
-│   ├── preprocessing.py
+├── k-mer-encoding/
 │   ├── prepare_features.py
-│   ├── train_model.py
-│   ├── train_decision_tree.py
+│   ├── train_random_forest.py
 │   ├── train_knn.py
+│   ├── train_decision_tree.py
 │   ├── predict_family.py
-│   ├── features/
-│   ├── output_dt/
-│   ├── output_knn/
-│   └── output_rf/
 │
-└── one-hot-encoding
-    ├── prepare_features_onehot.py
-    ├── train_model.py
-    ├── train_decision_tree.py
-    ├── train_knn.py
-    ├── predict_family.py
-    ├── predict_all_models.py
-    ├── features/
-    ├── output_dt/
-    ├── output_knn/
-    └── rm_output/
+├── one-hot-encoding/
+│   ├── prepare_features_onehot.py
+│   ├── train_model.py
+│   ├── train_knn.py
+│   ├── train_decision_tree.py
+│   ├── predict_all_models.py
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
 ---
 
-## ⚙️ Features
+## ⚙️ Requirements
 
-* DNA sequence preprocessing pipelines
-* Feature extraction using:
+Make sure you have Python 3.8+ installed.
 
-  * K-mer frequency encoding
-  * One-hot encoding
-* Model training:
+Install dependencies using:
 
-  * Decision Tree
-  * K-Nearest Neighbors (KNN)
-  * Random Forest
-* Evaluation outputs:
-
-  * Confusion matrices
-  * Accuracy reports
-  * Cross-validation results
-
----
-
-## 🚀 How to Run
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-```
-
-### 2. Install dependencies
-
-```bash
+```bash id="install01"
 pip install -r requirements.txt
 ```
 
-*(If `requirements.txt` is not provided, install: `numpy`, `pandas`, `scikit-learn`, `matplotlib`.)*
-
 ---
 
-### 3. Run K-mer pipeline
+## 📦 Python Dependencies
 
-```bash
-cd k-mer-encoding
-python prepare_features.py
-python train_model.py
+Equivalent pip installation:
+
+```bash id="install02"
+pip install numpy scikit-learn joblib
 ```
 
 ---
 
-### 4. Run One-hot pipeline
+## 🔄 Workflow
 
-```bash
-cd one-hot-encoding
-python prepare_features_onehot.py
-python train_model.py
+1. **Data Preparation**
+
+   * Convert FASTA files to JSON format
+
+2. **Feature Extraction**
+
+   * k-mer frequency encoding
+   * One-hot encoding
+
+3. **Model Training**
+
+   * Train RF, k-NN, and DT models
+
+4. **Prediction**
+
+   * Predict viral family
+
+5. **Similarity Analysis**
+
+   * Compute centroid-based cosine similarity
+
+---
+
+## ▶️ Usage
+
+### Step 1: Prepare Features
+
+```bash id="run01"
+python k-mer-encoding/prepare_features.py
+```
+
+or
+
+```bash id="run02"
+python one-hot-encoding/prepare_features_onehot.py
 ```
 
 ---
 
-## 📊 Outputs
+### Step 2: Train Models
 
-Each model generates results in its respective folder:
-
-* `output_dt/` → Decision Tree results
-* `output_knn/` → KNN results
-* `output_rf/` → Random Forest results
-* `rm_output/` → One-hot Random Model outputs
-
-Outputs include:
-
-* Confusion matrices
-* Accuracy logs
-* Classification reports
+```bash id="run03"
+python k-mer-encoding/train_random_forest.py
+python k-mer-encoding/train_knn.py
+python k-mer-encoding/train_decision_tree.py
+```
 
 ---
 
-## ❗ What is NOT included
+### Step 3: Prediction
 
-To keep the repository lightweight and reproducible, the following are **not included**:
-
-* ❌ Raw DNA sequence datasets
-* ❌ Large intermediate datasets
-* ❌ Pre-trained model files
-* ❌ Full experimental logs
+```bash id="run04"
+python k-mer-encoding/predict_family.py
+```
 
 ---
 
-## 🔁 Reproducibility
+## 📊 Results Summary
 
-You can reproduce the results by:
-
-1. Providing your own labeled DNA sequence dataset
-2. Running preprocessing scripts
-3. Generating features (K-mer or One-hot)
-4. Training models using the provided scripts
-
-The pipeline is modular and can be adapted to other biological sequence classification tasks.
+* k-mer representation achieved ~96.9% accuracy
+* One-hot encoding achieved ~90–94% accuracy
+* k-NN and Random Forest performed best
+* Decision Tree showed limited performance
 
 ---
 
-## 👥 Authors
+## ⚠️ Notes
+
+* Large files such as `.npy` and `.pkl` are excluded from the repository
+* Users must regenerate features using the provided scripts
+* Ensure correct dataset paths before execution
+
+---
+
+## 🔬 Research Context
+
+This work is part of ongoing research in **machine learning for viral protein sequence analysis** and may support downstream applications such as:
+
+* Viral classification
+* Sequence similarity analysis
+* Preliminary insights for drug repurposing
+
+---
+
+## 👨‍🔬 Authors and Affiliations
 
 **Ahmed AlShahab**
 📧 [dualsysco@gmail.com](mailto:dualsysco@gmail.com)
@@ -149,17 +165,20 @@ The pipeline is modular and can be adapted to other biological sequence classifi
 **Dr. Vaishali A. Chavan**
 📧 [vaishalichavan0605@gmail.com](mailto:vaishalichavan0605@gmail.com)
 
-**Dr. G. Y. Pathrikar College of Computer Science and IT**
+**Affiliation:**
+Dr. G. Y. Pathrikar College of Computer Science and IT
 MGM University, Chhatrapati Sambhajinagar
 
 ---
 
 ## 📜 License
 
-This project is open-source and available under the MIT License.
+MIT License
 
 ---
 
-## 🤝 Contributions
+## 📎 Citation
 
-Contributions, issues, and feature requests are welcome!
+If you use this work, please cite the associated research paper.
+
+---
